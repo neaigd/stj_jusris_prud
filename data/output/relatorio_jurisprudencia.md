@@ -1,6 +1,6 @@
 ---
 title: "Relatório de Jurisprudência STJ"
-date: "2026-12-18"
+date: "2026-12-19"
 tags:
   - alienação_fiduciária
   - ação_penal
@@ -35,7 +35,7 @@ tags:
 
 # Relatório de Jurisprudência STJ
 
-Relatório gerado em: 18/12/2026 04:02:37
+Relatório gerado em: 19/12/2026 03:58:17
 
 Total de teses encontradas: 279
 
